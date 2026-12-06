@@ -1,0 +1,21 @@
+# Скомпилированные файлы
+bin/
+obj/
+
+# Файлы Visual Studio
+.vs/
+*.user
+*.suo
+
+# Файлы ReSharper
+_ReSharper*/
+*.sln.DotSettings.user
+
+# Файлы отчётов о покрытии
+coverage/
+*.coverage
+*.cobertura.xml
+
+# Временные файлы
+*.tmp
+*.log
